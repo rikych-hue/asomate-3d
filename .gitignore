@@ -1,0 +1,14 @@
+# Se descargan con instalar.ps1
+herramientas/
+motor/venv/
+motor/modelos/*.onnx
+# Se generan al usarlo
+motor/gpu.json
+godot/.godot/
+__pycache__/
+# Videos: no subir material con derechos de autor
+videos/
+*.mp4
+*.mkv
+*.webm
+*.mov
